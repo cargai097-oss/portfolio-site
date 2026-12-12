@@ -1,0 +1,16 @@
+body {
+  background-color: lightpurple;
+  font-family: "Times New Roman", Times, serif;
+  padding: 20px;
+}
+
+
+p{
+  margin: 8px;
+}
+
+.reverse {
+  background-color: lightblue;
+  color: black;
+  padding: 3px;
+}
